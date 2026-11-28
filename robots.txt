@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://protector36.ru/sitemap.xml
